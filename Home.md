@@ -2,11 +2,11 @@
 
 ## Downloading Java
 
-CoreLauncher works with Java 17. You have to download Java 17 and add it to the system path variable.
+Core Launcher works with Java 17. You have to download it and add it to the system path variable.
 
-***Notice:** The launcher wrapper is in development process, as soon as there will be no need for these processes.*
+***Notice:** The launcher wrapper is in the development process, as soon as there will be no need for these processes.*
 
-### If you have earlier version of Java:
+### If you have an earlier version of Java:
 You have many options.
 - You can delete it.
 - You can remove it from the system path variable.
@@ -15,17 +15,17 @@ You have many options.
 ### Downloading Java 17
 1) Go to [Java 17 Download Page](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
 2) Download (JDK or JRE) and install it based on your OS.
-3) Check the path variable after install. (It should be like `.../jre|jdk 17.../bin`)
+3) Check the path variable after installation. (It should be like `.../jre|jdk 17.../bin`)
 
 ## Downloading Launcher
 You can download the latest version of the launcher from its [website](https://etkmlm.github.io/CoreLauncher).
 
-***Notice:** In my opinion, you should create a new folder for the launcher, because it creates a `config.json` and all of your settings are stored in this file. You don't want to lose it :)*
+***Notice:** In my opinion, you should create a new folder for the launcher, because it creates a `config.json` and all of your settings are stored in this file. You don't want to lose it :)*
 
 ## Run
 You have two options to run the launcher.
 1) Using a launch script. (see [Creating a Launch Script](#creating-a-launch-script))
-2) Clicking to the JAR twice. (Yup, like a normal app.)
+2) Clicking on the JAR twice. (Yup, like a normal app.)
 
 ## Creating a Launch Script
 `java -jar CoreLauncher.jar`
@@ -46,9 +46,9 @@ MacOS, you need to add
 cd "$(dirname "$0")"
 ```
 
-to the beggining of the script.
+to the beginning of the script.
 
-If you weren't change the launchers' JAR path, the launch script and launcher must be in the same directory.
+If you didn't change the launchers' JAR path, the launch script and launcher must be in the same directory.
 
 # Usage
 
@@ -66,4 +66,4 @@ Starts the launcher in offline mode.
 
 ## More
 
-Page by page documentation is [here](pages/pages.md).
+Page-by-page documentation is [here](pages/pages.md).
