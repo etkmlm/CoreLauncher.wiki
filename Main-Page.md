@@ -30,11 +30,17 @@ If you don't set up a profile account, the default account in the config will be
 2) **About button.** Opens the About popup as a message box.
 3) **Feedback button.** Opens the GitHub Issues page on the default browser.
 
-## Profile Dock Object
+## Dock Objects
+
+You can move a dock object by pressing the object longer than 1 seconds, and dragging it.
+
+### Profile Dock Object
 
 `Left Click` selects the profile.
 
 `Right Click` opens the profile dock menu.
+
+You can export the profile by quickly drag-dropping it to anywhere. If you press long it will move, not export.
 
 1) **Profile icon.**
 2) **Profile name.**
@@ -47,7 +53,7 @@ If you don't set up a profile account, the default account in the config will be
     6) **Create a Copy:** Creates a copy of the profile.
     7) **Remove:** Removes the profile from the dock.
 
-## Group Dock Object
+### Group Dock Object
 1) **Icons.** Icons of the first 4 profiles.
 2) **Group name.**
 3) **Group dock menu.**
