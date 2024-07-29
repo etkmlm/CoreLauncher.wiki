@@ -79,6 +79,6 @@ When any objects are selected, the selection menu will appear.
 **Delete:** Deletes the selected groups and removes the selected profiles from the dock.
 
 ### Dock Menu
-1) **All Profiles:** Opens the [profiles](Profile-Menu) dialog.
+1) **All Profiles:** Opens the [profile](Profile-Menu) dialog.
 2) **New Group:** Creates a new group.
 3) **New Profile:** Opens the [edit profile page](Edit-Profile-Page).
