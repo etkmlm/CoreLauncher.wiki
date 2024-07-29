@@ -10,7 +10,7 @@
 
 ## Custom Background Image
 
-You can select a custom image by clicking the `...` button.
+You can select a custom image by clicking the `...` button, and remove it by right-clicking on the image path.
 
 When an image is selected, the background of the launcher will be changed to the selected image.
 
