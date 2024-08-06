@@ -1,10 +1,16 @@
 # Getting started
 
+## Windows
+
+Core Launcher has an installer for Windows OS. You can view its source code and guide from [here](https://github.com/etkmlm/CoreLauncherInstaller).
+
+Or you can download it [directly](https://github.com/etkmlm/CoreLauncherInstaller/releases/download/1.0/CoreLauncherInstaller.exe). Then if you wish you can view [launchers' guide](#usage).
+
+**˅˅˅˅** If you do not have Windows OS, for now, you have to follow the installation steps. **˅˅˅˅**
+
 ## Downloading Java
 
 Core Launcher works with Java 17. You have to download it and add it to the system path variable.
-
-***Notice:** The launcher wrapper is in the development process, as soon as there will be no need for these processes.*
 
 ### If you have an earlier version of Java:
 You have many options.
