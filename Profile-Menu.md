@@ -7,6 +7,12 @@
 [3](#selection-menu) -
 [4](#search-box)
 
+## General
+
+`CTRL + A` selectes all profiles. (Only work on multiple select or dock mode.)
+
+`Delete` deletes selected profiles.
+
 ## Play Button
 Select the profile and close the profile menu.
 
