@@ -64,6 +64,10 @@ You can export the profile by quickly drag-dropping it to anywhere. If you press
 ## Tabs
 You can browse between tabs from here. 
 
+`Shift + Right Click` moves the current tab to the right.
+
+`Shift + Left Click` moves the current tab to the left.
+
 `Middle Click` or the close button where the right of the tab title closes the tab directly.
 
 The main page doesn't have a title, it is always in the left corner and not closeable.
@@ -72,6 +76,12 @@ The main page doesn't have a title, it is always in the left corner and not clos
 The dock provides you a desktop place for your profiles and groups.
 
 `Right Click` opens the [dock menu](#dock-menu).
+
+`CTRL + A` selects all dock objects.
+
+`Delete` deletes all selected dock objects. All data will be deleted.
+
+`Backspace` removes all selected dock objects. Only affects the dock.
 
 ### Selection
 You can select the dock objects while holding `CTRL` or marking the selection area by clicking and moving the cursor.
