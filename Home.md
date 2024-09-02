@@ -4,7 +4,7 @@
 
 Core Launcher has an installer for Windows OS. You can view its source code and guide from [here](https://github.com/etkmlm/CoreLauncherInstaller).
 
-Or you can download it [directly](https://github.com/etkmlm/CoreLauncherInstaller/releases/download/1.0/CoreLauncherInstaller.exe). Then if you wish you can view [launchers' guide](#usage).
+Or you can download it [directly](https://github.com/etkmlm/CoreLauncherInstaller/releases/download/1.1/CoreLauncherInstaller.exe). Then if you wish you can view [launchers' guide](#usage).
 
 **˅˅˅˅** If you do not have Windows OS, for now, you have to follow the installation steps. **˅˅˅˅**
 
