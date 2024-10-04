@@ -73,3 +73,7 @@ Starts the launcher in offline mode.
 ## More
 
 Page-by-page documentation is [here](Into-The-Launcher).
+
+# Developers
+
+Extension API documentation is [here](Extensions).
