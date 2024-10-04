@@ -1,5 +1,9 @@
 # Into The Launcher
 
+## Developing
+
+You can see the detailed guide for making extensions [here](Extensions).
+
 ## Page Mapping
 
 - [Main](Main-Page)
@@ -10,6 +14,7 @@
 - [Multiple Resource Browser](Multiple-Browser-Page)
 - [World Manager](Worlds-Page)
 - [Java Manager](Java-Page)
+- [Extensions](Extensions-Page)
 
 ## The First Time
 
