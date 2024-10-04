@@ -49,6 +49,16 @@ version=1.0
 target=>=1.16
 ```
 
+`target` property is a limit for the launchers' version.
+
+```
+>=1.16 means it allows all versions bigger than or equal to 1.16 (1.1.6)
+>1.16 means it allows all versions bigger than 1.16 (1.1.6)
+1.16 means it allows only the version 1.16 (1.1.6)
+<1.16 means it allows all version lower than 1.16 (1.1.6)
+<=1.16 means it allows all versions lower than or equal to 1.16 (1.1.6)
+```
+
 2) It should see like this:
 
 ![](https://raw.githubusercontent.com/etkmlm/CoreLauncher/master/images/wiki/api/properties.png)
@@ -73,6 +83,18 @@ This is the place where your adventure will begin. You can start to develop your
 You can pack your project into a JAR file. Go to `Maven Menu > Lifecycle > package` and after the hard work, your JAR file will be shown in `your project directory > target folder` as `Name-Version-SNAPSHOT.jar`
 
 ![](https://raw.githubusercontent.com/etkmlm/CoreLauncher/master/images/wiki/api/done.png)
+
+### 5 - Running Your Extension
+
+After you published your extension, you need to use it in the launcher, right?
+
+The launcher loads the extensions from a folder in the launcher executable path. So, you need to get into the launcher's application folder. Then create a folder named `extensions` and move your extension into it. Done!
+
+![](https://raw.githubusercontent.com/etkmlm/CoreLauncher/master/images/wiki/api/executable.png)
+
+*Sample view*
+
+More details for the extensions page [here](https://github.com/etkmlm/CoreLauncher/wiki/Extensions-Page).
 
 ## API
 
