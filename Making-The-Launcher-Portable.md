@@ -20,7 +20,7 @@ After you locate the folder of the launcher, if there is a `java` folder in it, 
 
 ### Installer Way
 
-This option is available for Windows only for now. If you have not required Java in your computer, you can just use the [installer](https://github.com/etkmlm/CoreLauncherInstaller/releases) to download the portable Java. Then back to the [move the launcher step](#move-the-launcher).
+This option is available for Windows only for now. If you have not required Java on your computer, you can just use the [installer](https://github.com/etkmlm/CoreLauncherInstaller/releases) to download the portable Java. Then back to the [move the launcher step](#move-the-launcher).
 
 If you have, the installer is not going to install the Java again. So you need to follow [this step](#get-the-java-portable) and download the portable Java. After this, move `java` to the launcher folder. Then you are ready for [move the launcher](#move-the-launcher)!
 
