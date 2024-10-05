@@ -70,6 +70,10 @@ Starts the launcher directly with the selected profile without opening any GUI.
 
 Starts the launcher in offline mode.
 
+## Making The Launcher Portable
+
+See [here](Making-The-Launcher-Portable).
+
 ## More
 
 Page-by-page documentation is [here](Into-The-Launcher).
