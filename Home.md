@@ -66,6 +66,12 @@ If you didn't change the launchers' JAR path, the launch script and launcher mus
 
 Starts the launcher directly with the selected profile without opening any GUI.
 
+### --launch
+
+`--launch "profile name"`
+
+Starts the launcher directly with the selected profile, and opens a GUI based on the `Don't Use GUI On Shortcuts` setting.
+
 ### --offline
 
 Starts the launcher in offline mode.
