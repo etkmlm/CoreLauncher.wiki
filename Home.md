@@ -116,7 +116,7 @@ chmod +x start.sh
 
 dsk="CoreLauncher.desktop"
 
-echo -e "[Desktop Entry]\nName=Core Launcher\nType=Application\nTerminal=false\nExec=$work/start.sh\nPath=$work" > $dsk
+echo -e "[Desktop Entry]\nName=Core Launcher\nType=Application\nTerminal=false\nExec=\"$work/start.sh\"\nPath=$work" > $dsk
 
 chmod a+x $dsk
 
